@@ -1,6 +1,0 @@
-{
-  "version": 2,
-  "algorithm": "ECDSA-P256-SHA256",
-  "payload": "eyJpc3N1ZWRBdCI6IjIwMjYtMTItMDVUMTM6Mjc6MDEuMzc5WiIsImxpY2Vuc2VJZCI6ImFuaXRpdW0tZ2xvYmFsIiwicHJvZHVjdCI6ImFuaXRpdW0iLCJyZXZva2VkRG9tYWlucyI6W10sInNlcXVlbmNlIjoxNzk2NDc3MjA3ODQyLCJzdGF0dXMiOiJhY3RpdmUiLCJ2ZXJzaW9uIjoxfQ",
-  "signature": "qCNtn40Np2YAyxCvCggLmkuYafTJR4QabRVdg9eKedISFcz5TMMi73_Z-truUcrv2vQrOiHNT0MvzGa7Zuj0ww"
-}
