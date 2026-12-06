@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "product": "anitium",
+  "packageVersion": "2.0.0",
+  "licenseId": "anitium-global",
+  "generationId": "b0db2d178c7d46daa418abc76c33c412",
+  "licenseCheckIntervalHours": 2,
+  "fullVerificationIntervalHours": 12,
+  "offlineGraceDays": 7,
+  "startupLoaderRequired": true,
+  "requiredArtifacts": [
+    "package-policy.json"
+  ],
+  "capabilities": [
+    "admin",
+    "community",
+    "player",
+    "reader",
+    "watch"
+  ]
+}
