@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "product": "anitium",
-  "packageVersion": "2.0.1",
+  "packageVersion": "2.0.2",
   "licenseId": "anitium-global",
-  "generationId": "c010b43a0cee4346b712553993efe44d",
+  "generationId": "de4f5ca6475b469bbfc7774e19e52752",
   "licenseCheckIntervalHours": 2,
   "fullVerificationIntervalHours": 12,
   "offlineGraceDays": 7,

@@ -1,6 +1,6 @@
 {
   "version": 2,
   "algorithm": "ECDSA-P256-SHA256",
-  "payload": "eyJpc3N1ZWRBdCI6IjIwMjYtMTItMTVUMTQ6MTQ6NDkuOTA3WiIsImxpY2Vuc2VJZCI6ImFuaXRpdW0tZ2xvYmFsIiwicHJvZHVjdCI6ImFuaXRpdW0iLCJyZXZva2VkRG9tYWlucyI6W10sInNlcXVlbmNlIjoxNzk3MzQ0MDgxNzA3LCJzdGF0dXMiOiJhY3RpdmUiLCJ2ZXJzaW9uIjoxfQ",
-  "signature": "Pl2Vxt-eH5-8mdur6BiU9egeCv4p5AMslqFUHLap-nGOmAh7w4TLHqCZ6gUmVoKAEvW2lbQaDgV2PggXBxkh1A"
+  "payload": "eyJpc3N1ZWRBdCI6IjIwMjYtMTItMjJUMDY6NTk6MDguOTc3WiIsImxpY2Vuc2VJZCI6ImFuaXRpdW0tZ2xvYmFsIiwicHJvZHVjdCI6ImFuaXRpdW0iLCJyZXZva2VkRG9tYWlucyI6W10sInNlcXVlbmNlIjoxNzk3OTIyNzMyMTc4LCJzdGF0dXMiOiJhY3RpdmUiLCJ2ZXJzaW9uIjoxfQ",
+  "signature": "4acmJVogPjNLnvW7SjdIsHGbP6E4uP6iFdh59-AlGUnupnhBt8O18c4nTlRlj1Q2bLJZ1kQ52n05b4mSpiF8pw"
 }
